@@ -1,0 +1,133 @@
+<!doctype html>
+<HTML> 
+	<HEAD>
+		<TITLE>Home Page Latrobe Restaurant</TITLE>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            .coverImage {
+                position: relative;
+                text-align: center;
+                color: white;
+                object-fit: unset;
+            }
+ 
+            /*
+            from w3schools
+            - vw from w3schools, allows text to scale with image correctly
+            */
+            .coverImageText1 {
+                position: absolute;
+                top: 35%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size:4vw;
+                text-align: center;
+            }
+            .coverImageText2 {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size:2vw;
+            }
+
+            #BodyTextBox img {
+                width: 300px;
+                height: 300px;
+                margin: 10px;
+                border-radius: 20px;
+            }
+
+        </style>
+	</HEAD>
+	<BODY>
+        <!--navigation-->
+        <div id="Navigation">
+            <ul class ="nav">
+                <li><a href="index.html" class="logoLink"><img src="../WebDevFinal/Images/RestaurantLogo.png" alt="Lectures & Lunch Logo"></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="booking.html">Bookings</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!--cover image-->
+        <div id = "CoverImage">
+            <div class="coverImage">
+                <img src="../WebDevFinal/Images/Cover-Image.jpg" alt="Cover Image" style="width: 100%;">
+                <h1 class="coverImageText1">Lectures & Lunch</h1>
+                <h2 class="coverImageText2">Bringing authentic North American BBQ <br>to Melbourne</h2>
+            </div>
+        </div>
+        
+        <!--main content-->
+        <div id="MainContent">
+            <div class="mainContent">
+                <div id="Heading">
+                    <h1 class = pageTitle>Home Page</h1>
+                </div>
+
+                <!--intro-->
+                <div id="introText">
+                    <p><b>Sink your teeth into the best Southern brisket this side of town.</b><br> From our South to yours, <b>L&L</b> brings the bold, smoky flavours of authentic North American barbecue straight to Melbourne. <b>Crafted with smoke, fire, and a whole lot of soul, </b>our menu brings the taste of America to you.</p>
+                </div>
+
+                <!--text box 1-->
+                <div id="BodyTextBox" class="textContainer">
+                    <div class="Square-Images">
+                        <img src="../WebDevFinal/Square-Images/MenuImage.png" style="float: right; margin-left: 15px;" alt="menu on a table">
+                    </div> 
+                    <h3 class="subTitle">Menu</h3>
+                    <p>
+                    From slow-smoked brisket and ribs that fall off the bone, to our house-made cornbread and creamy mac 'n' cheese, our menu is a love letter to Southern BBQ.
+                    Whether you're a meat-lover, sauce-seeker, or just here for the sides, there’s something for everyone.
+                    We also offer a variety of local craft beers and some favourites from overseas. Our menu also covers dietary needs with gluten free and vegan options.
+                    <a href="menu.html">Click here to explore our full menu!</a>
+                    </p>
+                </div>
+
+                <!--text box 2-->
+                <div id="BodyTextBox" class="textContainer">
+                    <img src="../WebDevFinal/Square-Images/DiningArea.jpg" style="float: left; margin-right: 15px;" alt="dining area">
+                    <h3 class="subTitle">Bookings</h3>
+                    <p>
+                    Open Monday to Friday from 11am till 9pm, and weekends 11am till 10pm.
+                    Reserve your table ahead of time and skip the queue. 
+                    Whether it's lunch, dinner, a special event or something inbetween, we've got you covered. 
+                    Walk-ins are welcome, but bookings are recommended for weekends. 
+                    <b><a href="booking.html">Click here to book your spot today!</a></b>
+                    </p>
+                </div>
+
+                <!--text box 3-->
+                <div id="BodyTextBox" class="textContainer">
+                    <img src="../WebDevFinal/Square-Images/bbq.jpg" style="float: right; margin-left: 15px;" alt="barbque grill with flames and coals">
+                    <h3 class="subTitle">Our Story</h3>
+                    <p>
+                    Born from a love of BBQ and a hunger for soul food down under, Lectures & Lunch was founded by two mates, one from Victoria, one from Virginia. 
+                    We blend traditional smoking techniques with Aussie hospitality to serve up bold, smoky, and unforgettable flavours. 
+                    <b><a href="about.html">Click here to read our story!</a></b>
+                    </p>
+                </div>
+
+                <!--text box 4-->
+                <div id="BodyTextBox" class="textContainer">
+                    <img src="../WebDevFinal/Square-Images/BBQRibs.jpg" style="float: left; margin-right: 15px;" alt="bbq ribs, salad, and chips on a plate">
+                    <h3 class="subTitle" style="text-align: left;">Gallery</h3>
+                    <p>
+                    Want a better look at our food options? 
+                    Head over to the gallery to get a look at our sizzling ribs, brilliant brisket burgers, creamy mac 'n' cheese and more!
+                    Check out some behind-the-scenes from the kitchen and customers making memories at our diner. 
+                    <b><a href="gallery.html">Click here to view our gallery!</a></b>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+	</BODY>
+</HTML> 

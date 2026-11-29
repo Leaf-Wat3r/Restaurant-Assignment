@@ -1,0 +1,56 @@
+<!doctype html>
+<HTML> 
+	<HEAD>
+		<TITLE>Gallery Latrobe Restaurant</TITLE>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            .gallery {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /*found on w3schools */
+                grid-gap: 10px;
+                padding: 5px;
+            }
+
+            .gallery img {
+                height: 210px;
+                width: 210px;
+                object-fit: cover;
+                border-radius: 15px;
+                align-content: center;
+            }
+
+        </style>
+	</HEAD>
+	<BODY>
+        <div id="Navigation">
+            <ul class ="nav">
+                <li><a href="index.html" class="logoLink"><img src="../WebDevFinal/Images/RestaurantLogo.png" alt="Lectures & Lunch Logo"></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="booking.html">Bookings</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div id="Heading">
+            <div id="mainContent" class="mainContent">
+                <h1 class="pageTitle">Gallery</h1>
+                <div class="gallery">
+                    <img src="../WebDevFinal/Square-Images/Wings.jpg" alt="chicken wings on a plate">
+                    <img src="../WebDevFinal/Square-Images/BBQRibs.jpg" alt="bbq ribs, chips, and salad on a plate">
+                    <img src="../WebDevFinal/Square-Images/FriedPickles.jpg" alt="fried pickles in a basket">
+                    <img src="../WebDevFinal/Square-Images/MacNCheese.jpg" alt="Mac'n'cheese in a bowl">
+                    <img src="../WebDevFinal/Square-Images/Rueben.jpg" alt="reuben slice">
+                    <img src="../WebDevFinal/Square-Images/Drink.jpg" alt="glass of lemonade">
+                    <img src="../WebDevFinal/Square-Images/KeyLime.jpg" alt="slice of key lime pie">
+                    <img src="../WebDevFinal/Square-Images/Beer&Wine.png" alt="Beer and wine being held up">
+                    <img src="../WebDevFinal/Square-Images/2GuysWithBeer.png" alt="2 men holding beers">
+                    <img src="../WebDevFinal/Square-Images/Patties.png" alt="burger patties on a bbq">
+                    <img src="../WebDevFinal/Square-Images/Wings2.png" alt="chicken wings on a plate">
+                    <img src="../WebDevFinal/Square-Images/MiniTacos.png" alt="mini tacos on a plate">
+                </div>
+            </div>
+        </div>
+	</BODY> 
+</HTML> 

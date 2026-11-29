@@ -1,0 +1,22 @@
+# Version Control and other Notes
+For the purposes of uni and myself
+
+## Current Versions
+1. WebDevelopmentResturant0 = 29/09/2025 (Monday Week 9)
+2. WebDevelopmentResturant1 = 06/10/2025 (Monnday Week 10)
+3. WebDevelopmentResturant2 = 07/10/2025 (Tuesday Week 10)
+4. WebDevelopmentResturant3 = 08/10/2025 (Wednesday Week 10)
+5. WebDevelopmentResturant4 = 09/10/2025 (Thursday Week 10)
+6. WebDevelopmentResturant5 = 14/10/2025 (Tuesday Week 11)
+7. WebDevelopmentResturant6 = 15/10/2025 (Wednesday Week 11)
+8. WebDevelopmentResturant7 = 19/10/2025 (Sunday Week 12)
+
+### Changes from last Version
+- created contact/location page
+    - google maps image
+    - contact details
+    - contact form
+- moved input form styling from booking poge to external CSS
+- added more images to gallery
+- added unique images to home page
+- fixed typos and grammar

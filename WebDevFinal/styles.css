@@ -1,0 +1,196 @@
+/*fix white borders*/
+html, body {
+  margin: 0;
+  padding: 0;
+  height: auto;
+  width: auto;
+  background-color: #ece6df;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #2e2e2e;
+}
+
+.mainContent {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+  background-color: #f9f6f2;
+  border-radius: 5px;
+}
+
+/*naviagation bar*/
+ul.nav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #242424;
+}
+
+/*naviagation bar list items*/
+ul.nav li {
+  float: left;
+}
+
+/*naviagation bar text*/
+ul.nav li a {
+  display: block;
+  color: #f4f4f4;
+  text-align: center;
+  padding: 28px 18px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+ul.nav li a:hover {
+  background-color: #111111;
+}
+
+/*styling for nav bar image*/
+ul.nav li a.logoLink {
+  padding: 0;
+  height: auto;
+}
+
+ul.nav li a.logoLink:hover {
+  padding: 0;
+  height: auto;
+  background-color: transparent;
+}
+
+ul.nav li a.logoLink img {
+  height: 75px;
+  padding-left: 15px;
+  display: block;
+}
+
+/*text boxes*/
+.textContainer {
+  border-radius: 25px;
+  margin-top: 30px;
+  border: 2px solid #b33a3a;
+  padding-left: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+  width: auto;
+  height: auto;
+  overflow: auto; /*need this for boxes to include images*/
+}
+
+/*text container headings*/
+.textContainer h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/*webpage titles*/
+h1.pageTitle {
+  color: #b33a3a; 
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 40px;
+}
+
+/*webpage subtitles*/
+h3.subTitle {
+  color: #b33a3a; 
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 30px;
+  margin-bottom: 1px;
+  }
+
+h4.subTitle {
+  color: #b33a3a; 
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+}
+
+/*body Text*/
+p {
+  color: #2e2e2e;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+}
+
+/*links*/
+a {
+  color: #b33a3a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #c1440e;
+  text-decoration: underline;
+}
+
+/*highlighted text*/
+span {
+  color: #b33a3a;
+}
+
+/*input form styling*/
+#inputForm {
+  border: 2px solid #b33a3a;
+  border-radius: 25px;
+  padding: 20px;
+  margin-top: 30px;
+  background-color: #f9f6f2;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 18px;
+}
+
+#inputForm * { /*w3schools universal selector*/
+  box-sizing: border-box; /*need this to fix input bar length*/
+}
+
+#inputForm label {
+  font-weight: bold;
+  color: #b33a3a;
+  display: block;
+  margin-top: 15px;
+}
+
+#inputForm input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+#inputForm select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+#inputForm textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#inputForm button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: #b33a3a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+#inputForm button:hover {
+  background-color: #a03030;
+}
